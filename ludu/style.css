@@ -1,0 +1,368 @@
+/* General Body Styling */
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+  }
+  
+  .disabled {
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+
+
+.button_roll{
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.guti_and_roll_button{
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+  .board {
+    display: grid;
+    grid-template-columns: 200px 100px 200px;
+    grid-template-rows: 200px 100px 200px;
+    width: 500px;
+    height: 500px;
+    background-color: #fff;
+    border: 2px solid #000;
+  }
+    
+  .red-team {
+    background-color: red;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .blue-team {
+    background-color: blue;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .yellow-team {
+    background-color: yellow;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .green-team {
+    background-color: green;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .center {
+    background-color: #fff;
+    border: 2px solid #000;
+    text-align: center;
+  }
+  
+  /* Roads */
+  .road {
+    display: grid;
+    background-color: #f8f9fa;
+  }
+  
+  .horizontal-road {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(7, 1fr);
+  }
+  
+  .vertical-road {
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+  
+  .road div {
+    border: 1px solid #000000;
+    background-color: #f1f1f1;
+  }
+
+  .center_white_board {
+    height: 70%;
+    width: 70%;
+    background-color: white;
+    border: 1px solid #000000;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-rows: repeat(2, 1fr);
+    align-items: center; 
+    
+  }
+  
+  .center_white_board div {
+    background-color: black;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    border-radius: 1rem;
+    border: 1px solid black;
+  }
+
+  .red_color{
+    display: inline-block;
+    background-color: red;
+    width: 20px;
+    height: 20px;
+    border-radius: 10rem;
+    border: 1px solid #000;
+  }
+  .blue_color{
+    display: inline-block;
+    background-color: blue;
+    width: 20px;
+    height: 20px;
+    border-radius: 10rem;
+    border: 1px solid #000;
+  }
+
+  .green_color{
+    display: inline-block;
+    background-color: green;
+    width: 20px;
+    height: 20px;
+    border-radius: 10rem;
+    border: 1px solid #000;
+  }
+  
+  .yellow_color{
+    display: inline-block;
+    background-color: yellow;
+    width: 20px;
+    height: 20px;
+    border-radius: 10rem;
+    border: 1px solid #000;
+  }
+  
+
+
+
+  .door {
+    width: 100%; 
+    height: 100%;
+  }
+  
+
+.guti{
+  width: 150px;
+  z-index: 1;
+  border: 5px solid #000;
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  align-items: center; 
+  
+}
+
+  
+
+
+/* Button Design */
+button {
+  padding: 12px 48px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4caf50, #2e7d32); /* Green gradient */
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c); /* Lighter gradient */
+  box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.3);
+  box-shadow: 0px 0px 10px rgba(76, 175, 80, 0.8);
+  transform: translateY(-3px);
+}
+
+
+button:disabled {
+  background: linear-gradient(135deg, #9e9e9e, #616161); /* Gray Gradient for Disabled */
+  color: #bdbdbd;
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+
+
+.cube-container {
+  perspective: 1000px;
+  width: 95px;
+  height: 95px;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+
+}
+
+.cube {
+  width: 60px; /* Cube width */
+  height: 60px; /* Cube height */
+  position: relative;
+  text-align: center;
+  transform-style: preserve-3d;
+  transform: rotateX(0deg) rotateY(0deg);
+  transition: transform 1s ease-in-out;
+}
+
+.face {
+  position: absolute;
+  width: 60px; /* Face width */
+  height: 60px; /* Face height */
+  background-color: #4caf50;
+  color: white;
+  font-size: 1.5em;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #ffffff;
+}
+
+/* Face positions */
+.face1 { transform: rotateY(0deg) translateZ(30px); }
+.face2 { transform: rotateY(90deg) translateZ(30px); }
+.face3 { transform: rotateY(180deg) translateZ(30px); }
+.face4 { transform: rotateY(-90deg) translateZ(30px); }
+.face5 { transform: rotateX(90deg) translateZ(30px); }
+.face6 { transform: rotateX(-90deg) translateZ(30px); }
+
+/* Dot styles */
+.dot {
+  width: 8px; /* Smaller dot width */
+  height: 8px; /* Smaller dot height */
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* Face 1 (center) */
+.face1 .dot {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Face 2 (two corners) */
+.face2 .dot:nth-child(1) {
+  top: 20%;
+  left: 20%;
+}
+.face2 .dot:nth-child(2) {
+  bottom: 20%;
+  right: 20%;
+}
+
+/* Face 3 (diagonal) */
+.face3 .dot:nth-child(1) {
+  top: 20%;
+  left: 20%;
+}
+.face3 .dot:nth-child(2) {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.face3 .dot:nth-child(3) {
+  bottom: 20%;
+  right: 20%;
+}
+
+/* Face 4 (four corners) */
+.face4 .dot:nth-child(1) {
+  top: 20%;
+  left: 20%;
+}
+.face4 .dot:nth-child(2) {
+  top: 20%;
+  right: 20%;
+}
+.face4 .dot:nth-child(3) {
+  bottom: 20%;
+  left: 20%;
+}
+.face4 .dot:nth-child(4) {
+  bottom: 20%;
+  right: 20%;
+}
+
+/* Face 5 (four corners + center) */
+.face5 .dot:nth-child(1) {
+  top: 20%;
+  left: 20%;
+}
+.face5 .dot:nth-child(2) {
+  top: 20%;
+  right: 20%;
+}
+.face5 .dot:nth-child(3) {
+  bottom: 20%;
+  left: 20%;
+}
+.face5 .dot:nth-child(4) {
+  bottom: 20%;
+  right: 20%;
+}
+.face5 .dot:nth-child(5) {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Face 6 (two columns) */
+.face6 .dot:nth-child(1) {
+  top: 20%;
+  left: 20%;
+}
+.face6 .dot:nth-child(2) {
+  top: 50%;
+  left: 20%;
+  transform: translateY(-50%);
+}
+.face6 .dot:nth-child(3) {
+  bottom: 20%;
+  left: 20%;
+}
+.face6 .dot:nth-child(4) {
+  top: 20%;
+  right: 20%;
+}
+.face6 .dot:nth-child(5) {
+  top: 50%;
+  right: 20%;
+  transform: translateY(-50%);
+}
+.face6 .dot:nth-child(6) {
+  bottom: 20%;
+  right: 20%;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    
+  <div class="game-container">
+    <div class="header">
+        <div class="top-row">
+            <button class="btn-again">🔄 Again!</button>
+            <div class="game-range">🎯 (Between 1 to 20)</div>
+        </div>
+        <div class="title">
+            🎲 Guess My Number!
+            <div class="number" id="my_number">❓</div>
+        </div>
+    </div>
+    <div class="game-content">
+        <div class="input-section">
+            <input placeholder="Enter your guess" id="text_field" type="number"></input>
+            <button class="btn-check">✔ Check!</button>
+        </div>
+        <div class="info-section">
+            <div class="status" id="result_display_board">Make your guess!</div>
+            <div class="status" id="result_display_board2"></div>
+            <div class="score">🏆 Score: <span id="score">20</span></div>
+            <div class="high-score">🥇 High Score: <span id="high_score">0</span></div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>

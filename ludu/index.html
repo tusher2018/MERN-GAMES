@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ludo Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+          
+    <div class="button_roll">
+       
+        <div class="guti_and_roll_button"> 
+            <div class="guti" id="home_0">
+                <span class="red_color" id="rr1"></span>
+                <span class="red_color" id="rr2"></span>
+                <span class="red_color" id="rr3"></span>
+                <span class="red_color" id="rr4"></span>
+            </div>
+            <button class="rolling_button">Roll</button>
+        </div>
+        <div class="guti_and_roll_button">
+            <button class="rolling_button">Roll</button>
+            <div class="guti" id="home_1">
+                <span class="yellow_color" id="yy1"></span>
+                <span class="yellow_color" id="yy2"></span>
+                <span class="yellow_color" id="yy3"></span>
+                <span class="yellow_color" id="yy4"></span>
+            </div>
+        </div>
+    </div>
+
+  <div class="board">
+    <div class="red-team">
+        <div class="center_white_board" id="safe_area_0">
+        </div>
+    </div>
+    <div class="road horizontal-road" id="blue_road">
+        <div id="12"></div>
+        <div id="13"></div>
+        <div id="14"></div>
+        <div id="11"></div>
+        <div id="b1"></div>
+        <div class="door" id="15">😍</div>
+        <div id="10"></div>
+        <div id="b2"></div>
+        <div id="16"></div>
+        <div id="9"></div>
+        <div id="b3"></div>
+        <div id="17"></div>
+        <div id="8"></div>
+        <div id="b4"></div>
+        <div id="18"></div>
+        <div id="7"></div>
+        <div id="b5"></div>
+        <div id="19"></div>
+        <div id="6"></div>
+        <div id="b6"></div>
+        <div id="20"></div>
+    </div>
+    <div class="blue-team">
+        <div class="center_white_board" id="safe_area_15">
+        </div>
+    </div>
+    <div class="road vertical-road" id="red_road">
+        <div id="59"></div>
+        <div class="door" id="0">😍</div>
+        <div id="1"></div>
+        <div id="2"></div>
+        <div id="3"></div>
+        <div id="4"></div>
+        <div id="5"></div>
+        <div id="58"></div>
+        <div id="r1"></div>
+        <div id="r2"></div>
+        <div id="r3"></div>
+        <div id="r4"></div>
+        <div id="r5"></div>
+        <div id="r6"></div>
+        <div id="57"></div>
+        <div id="56"></div>
+        <div id="55"></div>
+        <div id="54"></div>
+        <div id="53"></div>
+        <div id="52"></div>
+        <div id="51"></div>
+    </div>
+    <div class="center">
+        <div class="cube-container">
+            <div class="cube">
+              <div class="face face1">
+                <div class="dot"></div>
+              </div>
+              <div class="face face2">
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+              <div class="face face3">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+              <div class="face face4">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+              <div class="face face5">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+              <div class="face face6">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+            </div>
+          </div>
+    </div>
+    <div class="road vertical-road" id="green_road">
+        <div id="21"></div>
+        <div id="22"></div>
+        <div id="23"></div>
+        <div id="24"></div>
+        <div id="25"></div>
+        <div id="26"></div>
+        <div id="27"></div>
+        <div id="g6"></div>
+        <div id="g5"></div>
+        <div id="g4"></div>
+        <div id="g3"></div>
+        <div id="g2"></div>
+        <div id="g1"></div>
+        <div id="28"></div>
+        <div id="35"></div>
+        <div id="34"></div>
+        <div id="33"></div>
+        <div id="32"></div>
+        <div id="31"></div>
+        <div class="door" id="30">😍</div>
+        <div id="29"></div>
+    </div>
+    <div class="yellow-team">
+        <div class="center_white_board" id="safe_area_45">   
+    </div>
+    </div>
+    <div class="road horizontal-road" id="yellow_road">
+        <div id="50"></div>
+        <div id="y6"></div>
+        <div id="36"></div>
+        <div id="49"></div>
+        <div id="y5"></div>
+        <div id="37"></div>
+        <div id="48"></div>
+        <div id="y4"></div>
+        <div id="38"></div>
+        <div id="47"></div>
+        <div id="y3"></div>
+        <div id="39"></div>
+        <div id="46"></div>
+        <div id="y2"></div>
+        <div id="40"></div>
+        <div class="door" id="45">😍</div>
+        <div id="y1"></div>
+        <div id="41"></div>
+        <div id="44"></div>
+        <div id="43"></div>
+        <div id="42"></div>
+    </div>
+    <div class="green-team">
+        <div class="center_white_board" id="safe_area_30">   
+    </div>
+    </div>
+  </div>
+
+    <div class="button_roll">
+       
+        <div class="guti_and_roll_button"> 
+            <div class="guti" id="home_2">
+                <span class="blue_color" id="bb1"></span>
+                <span class="blue_color" id="bb2"></span>
+                <span class="blue_color" id="bb3"></span>
+                <span class="blue_color" id="bb4"></span>
+            </div>
+            <div>
+                <button class="rolling_button">Roll</button>
+            </div>
+            
+            
+        </div>
+        <div class="guti_and_roll_button">
+            <button class="rolling_button">Roll</button>
+            <div class="guti" id="home_3">
+                <span class="green_color" id="gg1"></span>
+                <span class="green_color" id="gg2"></span>
+                <span class="green_color" id="gg3"></span>
+                <span class="green_color" id="gg4"></span>
+            </div>
+        </div>
+    </div>
+
+
+
+  <script src="scripts.js"></script>
+</body>
+</html>

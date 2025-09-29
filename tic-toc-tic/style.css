@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: blue;
+    font-size: 10vmin;
+}
+.textsize2{
+    font-size: 5vmin;
+}
+
+body {
+    background-color: cadetblue;
+}
+.container{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+.game{
+    height: 70vmin;
+    width: 70vmin;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 1.5vmin;
+}
+
+
+.box{
+    color: black;
+background-color: antiquewhite;
+    height: 20vmin;
+    width: 20vmin;font-size: 18vmin;
+    border-radius: 1rem;
+}
+.reset_button{
+    padding: 2vmin;
+    margin: 2vmin;
+    background-color: blue;
+    color: aliceblue;
+    font-size: 5vmin;
+    border-radius: 1rem;
+}
+.hide{
+    display: none;
+}

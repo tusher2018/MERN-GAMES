@@ -1,0 +1,69 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dice Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Main Game Container -->
+  <div class="container">
+    <div id="result" class="hidden"> <h1>Player Win</h1></div><br>
+    <button class="button new-game" id="new_game">🔄 New Game</button>
+
+    <!-- Players Section -->
+    <div class="players">
+      <!-- Player 1 -->
+      <div class="player" id="player_1">
+        <h2>Player 1</h2>
+        <div class="score" id="player_1_total">0</div>
+        <div class="current">
+          <span class="current-title">Current</span>: <span id="player_1_current">0</span>
+        </div>
+      </div>
+      <!-- Player 2 -->
+      <div class="player" id="player_2">
+        <h2>Player 2</h2>
+        <div class="score" id="player_2_total">0</div>
+        <div class="current">
+          <span class="current-title">Current</span>: <span id="player_2_current">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dice Display -->
+    <div class="dice" id="dice">•</div>
+
+    <!-- Control Buttons -->
+    <div class="controls">
+      <button class="button" id="roll_dice">Roll Dice</button>
+      <button class="button" id="hold_value">Hold</button>
+    </div>
+  </div>
+
+  <!-- Dialog Box for Setting Winning Points -->
+  <div class="dialog" id="dialog_box">
+    <h1>Choose Your Winning Points</h1>
+    <input type="number" id="winning_points" placeholder="Enter points (e.g., 100)">
+    <div class="dialog-controls">
+      <button class="button" id="default_game">Play with Default</button>
+      <button class="button" id="start_game">Start</button>
+    </div>
+  </div>
+
+
+  <div class="overlay"></div>
+
+
+  <div class="alert-box">
+    <p>Please Enter a number Or play with defaults.</p>
+    <button id="close-alert">OK</button>
+</div>
+
+
+
+  <!-- JavaScript -->
+  <script src="scripts.js"></script>
+</body>
+</html>

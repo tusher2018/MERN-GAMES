@@ -1,0 +1,195 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Press Start 2P', cursive; /* Add game-like font */
+    background: linear-gradient(145deg, #000d25, #000000); /* Vibrant game-like background */
+    color: #fff;
+    overflow: hidden;
+}
+
+/* Game Container */
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 100vh;
+    width: 100vw;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Header Section */
+.header .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.header .title {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.header .number {
+    margin-top: 10px;
+    font-size: 3em;
+    color: #ffc107;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 255, 0, 0.7), 0 0 20px rgba(255, 255, 0, 0.5);
+}
+
+/* Game Content */
+.game-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 300px;
+}
+
+input {
+    width: 100%;
+    height: 50px;
+    resize: none;
+    border: 3px solid #ff5722;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 1em;
+    font-family: 'Press Start 2P', cursive;
+    background-color: #fff;
+    color: #333;
+    text-align: center;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff9800;
+    box-shadow: 0 0 10px rgba(255, 152, 0, 0.8);
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-family: 'Press Start 2P', cursive;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.btn-again {
+    background-color: #00bcd4;
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 188, 212, 0.6);
+}
+
+.btn-again:hover {
+    box-shadow: 0 6px 10px rgba(0, 188, 212, 0.8);
+}
+
+.btn-check {
+    background-color: #ff5722;
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(255, 87, 34, 0.6);
+}
+
+.btn-check:hover {
+    box-shadow: 0 6px 10px rgba(255, 87, 34, 0.8);
+}
+
+/* Info Section */
+.info-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.status {
+    color: #00e676;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 0 0 5px rgba(0, 230, 118, 0.7);
+}
+
+.score, .high-score {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+.score span, .high-score span {
+    color: #ffc107;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header .title {
+        font-size: 2em;
+    }
+
+    .header .number {
+        font-size: 2.5em;
+    }
+
+    .game-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    textarea {
+        height: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header .title {
+        font-size: 1.8em;
+    }
+
+    .header .number {
+        font-size: 2em;
+    }
+
+    button {
+        font-size: 0.9em;
+        padding: 10px 15px;
+    }
+}
